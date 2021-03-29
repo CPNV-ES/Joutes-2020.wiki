@@ -11,8 +11,9 @@ Demander à un des admins de faire un nouvel enregistrement dans Azure pour y r�
     * Cette adresse sert de point pour le retour des informations après le login dans Azure.
 
 ## Implémentation du login
-Utiliser le controller existant « AuthController » et implémentez ce snippet
-`    public function redirectToProvider()
+Créer le controller « App/Http/Controller/Auth/AuthController » et implémentez ce snippet
+```    
+public function redirectToProvider()
     {
         if(env('USER_ID'))
         {
@@ -23,4 +24,6 @@ Utiliser le controller existant « AuthController » et implémentez ce snippet
         {
             return Socialite::driver('azure')->redirect();
         }
-    }`
+    }
+```
+YOOO
