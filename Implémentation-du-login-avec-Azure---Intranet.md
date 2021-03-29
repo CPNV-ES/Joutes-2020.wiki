@@ -26,4 +26,28 @@ public function redirectToProvider()
         }
     }
 ```
-YOOO
+Voici un exemple de code pour gérer le callback
+```
+ public function handleProviderCallback()
+    {
+        try {
+            $user = Socialite::driver('azure')->user();
+        } catch (Exception $e) {
+            return Redirect::to('/auth/azure');
+        }
+
+        $authUser = findOnIntranet($user); //TODO
+        if(!empty($authUser)){
+            Auth::login($authUser);
+        }else{
+            return Redirect::to('/')->withErrors(['Votre utilisateur ne fait pas parti de l\'application']);;
+        }
+        return Redirect::to('/');
+    }
+```
+Liste des routes à ajouter
+```
+Route::get('/auth/azure', 'Auth\AuthController@redirectToProvider')->name('login');
+Route::get('/callback', 'Auth\AuthController@handleProviderCallback');
+Route::post('/auth/logout', 'Auth\AuthController@logoutUser');
+```
