@@ -14,7 +14,7 @@
     * Cette adresse sert de point pour le retour des informations après le login dans Azure.
 
 ## Implémentation du login
-Créer le controller « App/Http/Controller/Auth/AuthController » et implémentez ce snippet
+Créer le controller « App/Http/Controller/Auth/AuthController » et implémentez ce code
 ```    
 public function redirectToProvider()
     {
