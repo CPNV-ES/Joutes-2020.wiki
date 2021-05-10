@@ -54,3 +54,11 @@ Route::get('/auth/azure', 'Auth\AuthController@redirectToProvider')->name('login
 Route::get('/callback', 'Auth\AuthController@handleProviderCallback');
 Route::post('/auth/logout', 'Auth\AuthController@logoutUser');
 ```
+
+```
+'azure' => [
+        'client_id' => env('AZURE_KEY'),
+        'client_secret' => env('AZURE_SECRET'),
+        'redirect' => env('AZURE_REDIRECT_URI')
+    ],
+```
