@@ -1,8 +1,7 @@
 # Documentation – Implémentation Azure
 ## Prérequis
-- "laravel/socialite": "^5.2"
-
--Demander à un des admins de faire un nouvel enregistrement dans Azure pour y récupérer les champs ci-dessous
+- Package laravel/socialite (Composer)
+- Demander à un des admins de faire un nouvel enregistrement dans Azure pour y récupérer les champs ci-dessous
 * Les champs sont à spécifier dans le .env
     * AZURE_KEY=
     * AZURE_SECRET=
