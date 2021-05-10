@@ -1,6 +1,8 @@
 # Documentation – Implémentation Azure
 ## Prérequis
 - Package laravel/socialite (Composer)
+    - socialiteproviders/microsoft-azure
+    - socialiteproviders/vkontakte
 - Demander à un des admins de faire un nouvel enregistrement dans Azure pour y récupérer les champs ci-dessous
 * Les champs sont à spécifier dans le .env
     * AZURE_KEY=
