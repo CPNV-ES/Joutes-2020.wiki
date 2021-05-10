@@ -54,7 +54,7 @@ Route::get('/auth/azure', 'Auth\AuthController@redirectToProvider')->name('login
 Route::get('/callback', 'Auth\AuthController@handleProviderCallback');
 Route::post('/auth/logout', 'Auth\AuthController@logoutUser');
 ```
-
+Config des clés a ajouter pour azure dans services.php
 ```
 'azure' => [
         'client_id' => env('AZURE_KEY'),
