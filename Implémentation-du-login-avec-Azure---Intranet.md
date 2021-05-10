@@ -8,8 +8,8 @@
     * AZURE_KEY=
     * AZURE_SECRET=
     * AZURE_REDIRECT_URI=  
-* L’url est à spécifier soi-même. 
-    * Localhost pour le développement. « https://localhost/callback »
+* L’url est à spécifier soi-même. (Nécessite HTTPS) 
+    * Localhost pour le développement. « https://localhost/callback » 
     * L’adresse hébergée en production. « https://urlswisscenter/callback »
     * Cette adresse sert de point pour le retour des informations après le login dans Azure.
 
