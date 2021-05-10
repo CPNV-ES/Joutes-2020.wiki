@@ -3,7 +3,7 @@
 - Package laravel/socialite v5.2 (Composer)
     - socialiteproviders/microsoft-azure v4.2
     - socialiteproviders/vkontakte v4.2
-- Demander à un des admins de faire un nouvel enregistrement dans Azure pour y récupérer les champs ci-dessous
+- Demander à un des admins de faire un nouvel enregistrement dans Azure pour y récupérer les champs ci-dessous, cet [article](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/howto-configure-prerequisites-for-reporting-api) est très utile pour la configuration 
 * Les champs sont à spécifier dans le .env
     * AZURE_KEY=
     * AZURE_SECRET=
