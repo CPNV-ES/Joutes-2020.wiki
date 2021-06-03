@@ -76,7 +76,7 @@ The project is almost up and running. In the .env file you'll need to configure 
 
 And add the information for the connection with azure.
 
-[Implémentation du login avec Azure Intranet](./Implémentation-du-login-avec-Azure---Intranet.md)
+[Implémentation du login avec Azure Intranet](Implémentation-du-login-avec-Azure---Intranet)
 
 Create the database
 
