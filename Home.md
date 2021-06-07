@@ -76,7 +76,7 @@ The project is almost up and running. In the .env file you'll need to configure 
 
 And add the information for the connection with azure.
 
-[Implémentation du login avec Azure Intranet](Implémentation-du-login-avec-Azure---Intranet)
+[Documentation on implementation of the login with Azure Intranet](Implémentation-du-login-avec-Azure---Intranet)
 
 Create the database
 
@@ -97,6 +97,16 @@ In order to be logged as a developper, run this command
 ```bash
 $ php artisan make:devLogin <username>
 ```
+
+# Functionalities
+
+[All functionalities already implemented](Fonctionnalité)
+
+# Technical
+
+[Documentation technical](Doc-technique)
+
+
 
 # Docker
 
@@ -134,3 +144,4 @@ sudo docker-compose exec web npm run watch
 ```
 
 When you are done for the day, it is recommended that you run `sudo docker-compose down`. When you want to start the project again, run `sudo docker-compose up`.
+

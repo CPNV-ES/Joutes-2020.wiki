@@ -33,8 +33,16 @@ Exemples:
 2. `id`=122, `pool_id`=12, `team_id`=null, `pool_from_id`=4, `rank_in_pool=2`  => Le participant 122 est abstrait, ce sera le 2ème du classement de la poule 4
 3. `id`=122, `pool_id`=12, `team_id`=82, `pool_from_id`=4, `rank_in_pool=2`  => Quelque temps plus tard, le participant 122 est devenu concret, c'est l'équipe 82, qui s'est classée 2ème de la poule 4
 
+#### États d'une pool
+Chaque pool à un état à la fois ce qui permet d'avoir différente action sur la pool.
+
+![état des pools](https://github.com/CPNV-ES/Joutes-2020/blob/develop/docs/pool_state.png)
+
+### Évènement
+#### États d'un évènement
+Chaque évènement à un état à la fois ce qui permet d'avoir différente action sur la pool.
+
 ![état des évenements](https://github.com/CPNV-ES/Joutes-2020/blob/develop/docs/event_state.png)
 
 
 
-![état des pools](https://github.com/CPNV-ES/Joutes-2020/blob/develop/docs/pool_state.png)
