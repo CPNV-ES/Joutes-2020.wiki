@@ -1,14 +1,14 @@
 # Documentation technique
 Ce document centralise des informations techniques utiles aux développeurs de l'application.
 ## Définitions
-### Poule
+### Pool
 Groupe d'équipes qui vont s'affronter dans des matches jusqu'à obtention d'un classement final.
-Une poule est dans l'un des quatre états suivants:
+Une pool est dans l'un des quatre états suivants:
 1. Préparation: on est en train de définir ses participants, horaires, matches, etc...
 2. Prête: on peut la visualiser mais sans rien modifier
 3. En cours: on peut introduire des résultats de match
 4. Terminée: on peut la visualiser mais sans rien modifier, le classement est définitif
-### Participants à une poule
+### Participants à une pool
 Il faut distinguer deux types de participants:
 1. **Concret** : une des équipes inscrites au tournoi, dont on peut afficher le nom dans le planning des matches et le classement
 2. **Abstrait** : une équipe qui ne sera identifiée que quand le classement des poules de la phase précédente sera définitif. Exemple: une poule de quatre équipes en phase 2 regroupe le premier et le deuxième de deux poules de la phase 1
@@ -33,12 +33,25 @@ Exemples:
 2. `id`=122, `pool_id`=12, `team_id`=null, `pool_from_id`=4, `rank_in_pool=2`  => Le participant 122 est abstrait, ce sera le 2ème du classement de la poule 4
 3. `id`=122, `pool_id`=12, `team_id`=82, `pool_from_id`=4, `rank_in_pool=2`  => Quelque temps plus tard, le participant 122 est devenu concret, c'est l'équipe 82, qui s'est classée 2ème de la poule 4
 
+### Évènement
+Groupe d'équipes qui vont s'affronter dans des matches jusqu'à la fin de tous les évènements.
+Un évènement est dans l'un des quatre états suivants:
+1. Préparation: on est en train de définir ses tournois, horaires, matches, etc...
+2. Inscription: les participants peuvent créer des équipes dans les tournois qu'ils veulent et si inscrire.
+3. En cours: on peut introduire des résultats de match
+4. Terminée: on peut la visualiser mais sans rien modifier, le classement est définitif
+
+
 ### Différents états de l'application
 
-Il y a deux diagrammes d'état. Un pour l'événement et un pour les pools. Les deux dépendent l'un de l'autre.
-On ne peut pas passer une pool en "Ready" tant que l'évenement n'est pas lui même "En cours". 
-De même pour l'évenement : il ne peut pas être en état "Terminé" tant que toutes les pools ne sont pas dans l'état "Terminée".
-![état des évenements](https://github.com/CPNV-ES/Joutes-2020/blob/master/docs/application_states.jpg)
+Il y a deux diagrammes d'état.
+* Un pour l'événement et un pour les pools. 
+* Les deux dépendent l'un de l'autre.
+* On ne peut pas passer une pool en "Ready" tant que l'évenement n'est pas lui même "En cours". 
+*De même pour l'évenement : il ne peut pas être en état "Terminé" tant que toutes les pools ne sont pas dans l'état "Terminée".
+
+![état des évenements](https://github.com/CPNV-ES/Joutes-2020/blob/master/docs/application_states.png)
+
 
 
 
