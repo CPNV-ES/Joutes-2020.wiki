@@ -3,11 +3,38 @@ Ce document centralise des informations techniques utiles aux développeurs de l
 ## Contexte
 Cette application sera utilisée par les professeurs de sport lors des joutes sportives de fin d'année. Elle sert à organiser plusieurs tournois lors d'un évènement. Les élèves peuvent s'inscrire à des équipes créées lors d'un évènement.
 ## Application actuelle
-Joutes est hébergé sur SwissCenter. Le développement se fait en local. Lors d'une release sur master, il faut déployer l'application avec capistrano.
+Joutes est hébergé sur [SwissCenter](https://joutes.mycpnv.ch). Le développement se fait en local. Lors d'une release sur master, il faut déployer l'application avec capistrano.
 ## Base de donnée
 [Lien vers la doc de la db](https://github.com/CPNV-ES/Joutes-2020/wiki/Database)
-## Dépendances
-Il y a plusieurs paquets obligatoire au fonctionnement de l'application. Pour les installer, il 
+## Outils utilisés
+### Mix
+Mix est une surcouche de webpack qui permet de gérer les assets facilement, il est fourni dans l’installation de base de Laravel, et propose une configuration par défaut prévue pour être utilisée avec les vues blade.
+
+Mix se charge de transpiler tous les assets utilisés côté client de l’application (JavaScript et css). Il utilise une configuration par défaut qui suffit à nos besoins, on peut cependant facilement la modifier à travers le fichier webpack.mix.js.
+
+Les fichiers originaux, sont situés dans le dossier resources/assets et sont transpilés par mix dans public/** dépendant du type d’asset.
+
+Le fichier webpack.mix.js décrit exactement quels fichiers sont transpilés vers quelle destination.
+
+Pour lancer la génération des assets il existe 3 commandes à taper à la racine du projet:
+
+* npm run dev transpile pour le développement (avec sourcemaps)
+* npm run watch retranspile automatiquement à chaque modification de fichier
+* npm run prod transpile pour la production (minifié et nommé avec un hash)
+* La configuration de base de mix utilise plusieurs modules webpack qui permettent : 
+
+JavaScript
+* Utiliser le standard de code ES63
+* Utiliser les imports de modules (à la node.js)
+* Réécriture des urls (pour charger les modules node js)
+
+SASS
+* Réécriture des urls ( ~ permet des charger un module .js)
+### Composer
+Composer est un logiciel gestionnaire de dépendances libre écrit en PHP. Il permet à ses utilisateurs de déclarer et d'installer les bibliothèques dont le projet principal a besoin.
+
+### Npm
+npm est le gestionnaire de paquets officiel de Node.js.
 ## Technologies utilisées
 * Laravel / Blade / Php
 * JS / jQuery
@@ -15,7 +42,7 @@ Il y a plusieurs paquets obligatoire au fonctionnement de l'application. Pour le
 
 
 ## Installation
-
+[Lien vers l'installation](https://github.com/CPNV-ES/Joutes-2020/blob/master/README.md)
 ## Pratiques appliquées
 ## Définitions
 ### Pool
