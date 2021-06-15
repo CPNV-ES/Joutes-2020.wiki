@@ -48,7 +48,7 @@ Il y a deux diagrammes d'état.
 * Un pour l'événement et un pour les pools. 
 * Les deux dépendent l'un de l'autre.
 * On ne peut pas passer une pool en "Ready" tant que l'évenement n'est pas lui même "En cours". 
-*De même pour l'évenement : il ne peut pas être en état "Terminé" tant que toutes les pools ne sont pas dans l'état "Terminée".
+* De même pour l'évenement : il ne peut pas être en état "Terminé" tant que toutes les pools ne sont pas dans l'état "Terminée".
 
 ![état des évenements](https://github.com/CPNV-ES/Joutes-2020/blob/master/docs/application_states.png)
 
