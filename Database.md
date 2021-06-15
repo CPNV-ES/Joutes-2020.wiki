@@ -1,0 +1,1 @@
+![](https://github.com/CPNV-ES/Joutes-2020/blob/develop/docs/SchemaDB.png)
