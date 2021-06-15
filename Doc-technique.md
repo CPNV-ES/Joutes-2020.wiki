@@ -1,5 +1,22 @@
 # Documentation technique
 Ce document centralise des informations techniques utiles aux développeurs de l'application.
+## Contexte
+Cette application sera utilisée par les professeurs de sport lors des joutes sportives de fin d'année. Elle sert à organiser plusieurs tournois lors d'un évènement. Les élèves peuvent s'inscrire à des équipes créées lors d'un évènement.
+## Application actuelle
+Joutes est hébergé sur SwissCenter. Le développement se fait en local. Lors d'une release sur master, il faut déployer l'application avec capistrano.
+## Base de donnée
+[Lien vers la doc de la db](https://github.com/CPNV-ES/Joutes-2020/wiki/Database)
+## Dépendances
+Il y a plusieurs paquets obligatoire au fonctionnement de l'application. Pour les installer, il 
+## Technologies utilisées
+* Laravel / Blade / Php
+* JS / jQuery
+* SCSS
+
+
+## Installation
+
+## Pratiques appliquées
 ## Définitions
 ### Pool
 Groupe d'équipes qui vont s'affronter dans des matches jusqu'à obtention d'un classement final.
