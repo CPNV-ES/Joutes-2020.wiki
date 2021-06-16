@@ -112,6 +112,7 @@ Finally, you just have to run the commande :
 ```
 cap production deploy 
 ```
+If you added some new restful routes, don't forget to add the ->register() function to them. It won't work otherwise.
 # Docker
 
 ## Set up
