@@ -3,6 +3,10 @@
     Dernière modification: 14 juin 2021
     Auteurs: Zaïd Schouwey, William Hausmann, Cyril Goldenschue
 
+## Fonctionnalités 2020
+
+[Installation doc](https://github.com/CPNV-ES/Joutes-2020/wiki/Analyse)
+
 # Bilan du projet en juin 2021
 
 ## Fonctionalités ajoutées
@@ -110,6 +114,11 @@ Ainsi, une personne en difficulté pouvait toujours demander de l'aide à ses co
     - Pour le moment il est possible de se connecter sur le site, mais il n'est pas possible de s'inscrire à un tournoi.
     - Il faudra ajouter cette fonctionnalité pour que projet soit utilisable pour les futures joutes.
 
+- Création d'équipe
+    - Il faudrait ajouter une fonctionnalité permettant de créer une nouvelle équipe
+    - Il faudrait aussi pouvoir rejoindre une équipe tant qu'elle n'est pas complète.
+    - La taille de l'équipe est réglée automatiquement par le tournois où l'équipe est créée.
+
 - Visionnage
     - Il faudra faire une fenêtre permettant de voir l'ordre des matches pour une poule. Cette fenêtre serait affichée sur un écran de télévision.
 
@@ -130,5 +139,5 @@ Ainsi, une personne en difficulté pouvait toujours demander de l'aide à ses co
         - De mettre le format suivant pour le nom de la poule : "1 - A" ce qui correspond à "numéro de phase - nom de la poule".
 
 - État événement/poule
-    - Il faudra ajouter dans la méthode des poules et des évènements des fonctions permettant d'avoir un retour de l'état actuel.
+    - Il faudra ajouter dans le modèle des poules et des évènements des fonctions permettant d'avoir un retour de l'état actuel.
     - Ces fonctions permettraient d'ajouter des fonctionnalités en rapport à l'état de l'événement ou de la poule.
