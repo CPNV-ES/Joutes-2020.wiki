@@ -10,7 +10,7 @@ Here we found the summary of all the documentation for the Joutes project.
 ## App
 1. [Migrations and Seeding](https://github.com/CPNV-ES/Joutes-2020/wiki/Database)
 2. [Assets](https://github.com/CPNV-ES/Joutes-2020/wiki/Assets)
-3. [Datatable]()
+3. [Datatable](https://github.com/CPNV-ES/Joutes-2020/wiki/Implement-Datatable)
 
 ## Deployment
 [Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
