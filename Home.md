@@ -1,28 +1,14 @@
 ![CPNV joutes logo](https://github.com/CPNV-ES/Joutes/blob/master/wiki/logo-black.png)
 
-# Joutes 2020
-This project was carried out in the CPNV. Its main purpose is to help the sports teacher manage the sports games each year.
-
 # Docs summary
 
-Here we found the summary of all the documentation for the Runners project.
+Here we found the summary of all the documentation for the Joutes project.
 
 ## Installation of the dev envirement
 [Installation doc](https://github.com/CPNV-ES/Joutes-2020/wiki/Proc%C3%A9dure-d'installation)
 
-Create the database
-
-    DROP DATABASE IF EXISTS joutes;
-    CREATE DATABASE joutes;
-
-**Note: DO NOT use an external program (e.g. Workbench) to synchronize the database model.**
-
-Finally, seed the DB
-
-```bash
-$ php artisan migrate
-$ php artisan db:seed
-```
+## App
+1. [Migrations and Seeding](https://github.com/CPNV-ES/Joutes-2020/wiki/Database)
 
 ## Dev login
 Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%A0-l'application)
