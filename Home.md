@@ -25,7 +25,8 @@ Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Jout
 
 # Functionalities
 
-[All functionalities already implemented](Fonctionnalité-actuelle)
+* [All functionalities already implemented](Fonctionnalité-actuelle)
+* [Functionalities added (2020-2021)](https://github.com/CPNV-ES/Joutes-2020/wiki/Analyse#fonctionalit%C3%A9s-ajout%C3%A9es)
 
 # Technical
 
