@@ -1,9 +1,9 @@
 # Documentation technique
 Ce document centralise des informations techniques utiles aux développeurs de l'application.
 ## Contexte
-Cette application sera utilisée par les professeurs de sport lors des joutes sportives de fin d'année. Elle sert à organiser plusieurs tournois lors d'un évènement. Les élèves peuvent s'inscrire à des équipes créées lors d'un évènement.
+Cette application sera utilisée par les professeurs de sport lors des joutes sportives de fin d'année. Elle sert à organiser plusieurs tournois lors d'un évènement. Les élèves peuvent s'inscrire à des équipes créées lors d'un évènement. Il y a aussi une gestion des roles d'utilisateurs.
 ## Application actuelle
-Joutes est hébergé sur [SwissCenter](https://joutes.mycpnv.ch). Le développement se fait en local. Lors d'une release sur master, il faut déployer l'application avec capistrano.
+Joutes est hébergé sur [SwissCenter](https://joutes.mycpnv.ch). Le développement se fait en local. Lors d'une release sur master, il faut déployer l'application avec capistrano comme expliqué dans le Readme.
 ## Base de donnée
 [Lien vers la doc de la db](https://github.com/CPNV-ES/Joutes-2020/wiki/Database)
 ## Outils utilisés
@@ -44,6 +44,7 @@ npm est le gestionnaire de paquets officiel de Node.js.
 ## Installation
 [Lien vers l'installation](https://github.com/CPNV-ES/Joutes-2020/wiki)
 ## Pratiques appliquées
+Les conventions classiques de laravel ont été appliquées. Rien de spécial n'est à relever.
 ## Définitions
 ### Pool
 Groupe d'équipes qui vont s'affronter dans des matches jusqu'à obtention d'un classement final.
