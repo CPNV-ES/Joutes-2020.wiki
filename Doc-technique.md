@@ -42,7 +42,7 @@ npm est le gestionnaire de paquets officiel de Node.js.
 
 
 ## Installation
-[Lien vers l'installation](https://github.com/CPNV-ES/Joutes-2020/wiki)
+[Doc d'installation](https://github.com/CPNV-ES/Joutes-2020/wiki/Proc%C3%A9dure-d'installation)
 ## Pratiques appliquées
 Les conventions classiques de laravel ont été appliquées. Rien de spécial n'est à relever.
 ## Définitions
