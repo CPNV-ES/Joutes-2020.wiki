@@ -29,7 +29,7 @@ Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Jout
 
 # Technical
 
-[Documentation technical](https://github.com/CPNV-ES/Joutes-2020/wiki/Doc-technique)
+[Technical Documentation](https://github.com/CPNV-ES/Joutes-2020/wiki/Doc-technique)
 
 
 
