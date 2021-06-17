@@ -17,7 +17,7 @@ Here we found the summary of all the documentation for the Joutes project.
 2.
 3.
 
-Deployment
+## Deployment
 * [Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
 
 ## Dev login
