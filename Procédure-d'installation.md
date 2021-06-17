@@ -39,6 +39,10 @@ $ composer install
 $ npm install
 ```
 
+Then, compile the assets
+```bash
+$ npm run dev
+```
 Now, you need to create the .env file. You just have to copy the .env.exemple
 
 ```bash
