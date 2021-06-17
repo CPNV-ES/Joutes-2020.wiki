@@ -1,6 +1,6 @@
     Document : Bilan du projet v1.0
     Projet : Joutes 
-    Dernière modification: 14 juin 2021
+    Dernière modification: 17 juin 2021
     Auteurs: Zaïd Schouwey, William Hausmann, Cyril Goldenschue
 
 ## Fonctionnalités 2020
