@@ -5,3 +5,4 @@ Finally, you just have to run the commande :
 cap production deploy 
 ```
 If you added some new restful routes, don't forget to add the ->register() function to them. It won't work otherwise.
+If you change the repository, you'll need to apply modifications by following [this procedure](https://cpnv-es.github.io/capify_laravel_for_swisscenter.html)
