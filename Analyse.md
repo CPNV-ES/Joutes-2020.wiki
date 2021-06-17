@@ -12,14 +12,14 @@
 ## Fonctionalités ajoutées
 
 ### Ergonomie
-#### Ajustement de l'érgonomie du site
+#### Ajustement de l'ergonomie du site
 - Changement des couleurs.
 - Utilisation du même format pour tous les boutons.
 
 ### Inscription
 #### Authentification
 - On peut se connecter à l'application avec son compte Azure du CPNV.
-- Les droits sont par défaut tous les même (student)
+- Les droits sont par défaut tous les mêmes (student)
 - On peut se déconnecter.
 
 
@@ -28,7 +28,7 @@
 - L'administrateur peut créer un événement depuis la page principale.
 - Pour créer un événement il faut un titre et une image.
 - Drag and drop de l'image pour une utilisation facilitée.
-    - Les seuls extensions acceptées sont .png, .jpg, .jpeg.
+    - Les seules extensions acceptées sont .png, .jpg, .jpeg.
     - Peu importe la taille de l'image elle est redimensionnée pour aller dans la zone d'affiche de l'image lors du listage des événements.
 
 #### Changement d'état
@@ -36,33 +36,32 @@
 
 ### Tournois
 #### Duplication de tournois
-- On peut choisir de dupliquer un tournois déjà existant depuis la page de création de tournois.
-- Les tournois à dupliquer sont visibles par rapport au sport qui est séléctionné.
+- On peut choisir de dupliquer un tournoi déjà existant depuis la page de création de tournois.
+- Les tournois à dupliquer sont visibles par rapport au sport qui est sélectionné.
 - Les équipes, les parties et les résultats ne sont pas dupliqués avec le tournois
 
 #### Page d'accueil du tournois
-- La liste des équipes inscritent ont été supprimé dans la partie "visualisation".
+- La liste des équipes inscrites a été supprimée dans la partie "visualisation".
 - Changement du style du tableau d'affichage.
-- On peut voir dans quel poule provient un équipe en survolant la cellule contenant le nom de l'équipe dans le tableau.
-
+- On peut voir dans quelle poule provient une équipe en survolant la cellule contenant le nom de l'équipe dans le tableau.
 
 ### Poules
 #### Fermeture d'une poule
-- On peut fermer une poule avec un bouton sur la page de visualisation du tournois.
+- On peut fermer une poule avec un bouton sur la page de visualisation du tournoi.
 - Le bouton est activé quand tous les matches ont un score inséré et que l'état de la poule est "en cours".
 - Le bouton est désactivé quand les conditions ne sont pas réunies.
 
 #### Amélioration de l'édition d'une poule
 - On peut changer le nom de la poule quand elle est "en préparation".
 - On peut supprimer la poule quand elle est "en préparation".
-- On peut passer à l'état suivant quand on a complétement remplis la poule grâce à un bouton.
-- Il est possible de retourner sur page d'accueil du tournois avec le bouton de retour en arrière.
+- On peut passer à l'état suivant quand on a complétement rempli la poule grâce à un bouton.
+- Il est possible de retourner sur page d'accueil du tournoi avec le bouton de retour en arrière.
 
 #### Gestion des matches
 - Quand la poule est dans l'état "En préparation" il est possible d'ajouter
 - Quand un match est créé on peut choisir quelles équipes s'affronteront ainsi de l'heure du match et le terrain.
-- Lors d'ajout, d'édition ou de suppression il est possible de sauvegarder les modifications, avec un bouton, pour appliquer ces modifications.
-- Pour supprimer les matches il est possible d'en séléctionner plusieurs en même temps puis de sauvegarder les modifications.
+- Lors d'ajouts, d'édition ou de suppression il est possible de sauvegarder les modifications, avec un bouton, pour appliquer ces modifications.
+- Pour supprimer les matches il est possible d'en sélectionner plusieurs en même temps puis de sauvegarder les modifications.
 
 #### Changement d'état
 - On peut changer d'état si les conditions sont réunies pour grâce à un bouton en haut de la page.
@@ -70,15 +69,15 @@
 
 ### Utilisateurs
 #### Affichage
-- Depuis la page d'accueil du site et en étant connecter en tant qu'administrateur, il est possible de voir un onglet "Personnes".
+- Depuis la page d'accueil du site et en étant connecté en tant qu'administrateur, il est possible de voir un onglet "Personnes".
 - Dans l'onglet "Personnes" une liste des utilisateurs s'étant déjà connectés est affichée.
 - On peut voir le nom, prénom, rôle d'une personne ainsi que les équipes et les événements où un utilisateur a participé.
 - On peut rechercher un utilisateur dans la liste.
 - On peut trier la liste par colonne.
 
 #### Gestion
-- On peut modifier la rôle d'une personne depuis la page "Personne".
-- On peut séléctionner plusieurs personnes puis cliquer sur le bouton "Supprimer" qui est apparu en haut de la liste pour supprimer les utilisateurs.
+- On peut modifier le rôle d'une personne depuis la page "Personne".
+- On peut sélectionner plusieurs personnes puis cliquées sur le bouton "Supprimer" qui est apparu en haut de la liste pour supprimer les utilisateurs.
 
 ### SwissCenter
 #### Déploiement
@@ -86,13 +85,9 @@
 
 ### Matches
 #### Insérition d'un score
-- On peut insérer un score depuis la page de détailes de la poule quand elle est dans l'état "en cours".
+- On peut insérer un score depuis la page de détails de la poule quand elle est dans l'état "en cours".
 - Un bouton permet de sauvegarder les scores insérés.
-- Lors de la sauvegarde les rangs sont mis à jours et la page est rafraichie.
-
-
-
-
+- Lors de la sauvegarde les rangs sont mis à jour et la page est rafraichie.
 
 
 
@@ -141,3 +136,6 @@ Ainsi, une personne en difficulté pouvait toujours demander de l'aide à ses co
 - État événement/poule
     - Il faudra ajouter dans le modèle des poules et des évènements des fonctions permettant d'avoir un retour de l'état actuel.
     - Ces fonctions permettraient d'ajouter des fonctionnalités en rapport à l'état de l'événement ou de la poule.
+
+- Protection des routes
+    - Il faut ajouter des protections aux routes car actuellement elles sont sans défense ce qui permet à un utilisateur malveillant d'accéder à des fonctionnalités qu'il n'est pas censé voir.
