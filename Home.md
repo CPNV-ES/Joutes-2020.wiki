@@ -12,11 +12,6 @@ Here we found the summary of all the documentation for the Joutes project.
 2. [Assets](https://github.com/CPNV-ES/Joutes-2020/wiki/Assets)
 3. [Datatable]()
 
-## Api
-1.
-2.
-3.
-
 ## Deployment
 * [Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
 
