@@ -93,10 +93,7 @@ $ php artisan db:seed
 ```
 
 ## Dev login
-In order to be logged as a developper, run this command
-```bash
-$ php artisan make:devLogin <username>
-```
+Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%A0-l'application)
 
 # Functionalities
 
