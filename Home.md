@@ -9,6 +9,16 @@ Here we found the summary of all the documentation for the Joutes project.
 
 ## App
 1. [Migrations and Seeding](https://github.com/CPNV-ES/Joutes-2020/wiki/Database)
+2. [Assets](https://github.com/CPNV-ES/Joutes-2020/wiki/Assets)
+3. [Datatable]()
+
+## Api
+1.
+2.
+3.
+
+Deployment
+* [Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
 
 ## Dev login
 Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%A0-l'application)
@@ -21,13 +31,7 @@ Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Jout
 
 [Documentation technical](Doc-technique)
 
-# Deploy on SwissCenter
-To deploy the project on swisscenter, you first have to merge to master and also have to push the public folder on github. Otherwise the project deployed won't have any js/css. Then, you need to make a new release.
-Finally, you just have to run the commande : 
-```
-cap production deploy 
-```
-If you added some new restful routes, don't forget to add the ->register() function to them. It won't work otherwise.
+
 # Docker
 
 ## Set up
