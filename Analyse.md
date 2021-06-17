@@ -5,7 +5,7 @@
 
 ## Fonctionnalités 2020
 
-[Fonctionnalités 2020](https://github.com/CPNV-ES/Joutes-2020/wiki/Fonctionnalité_2020.md)
+[Fonctionnalités 2020](Fonctionnalité-actuelle)
 
 # Bilan du projet en juin 2021
 

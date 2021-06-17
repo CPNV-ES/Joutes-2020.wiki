@@ -15,7 +15,7 @@ Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Jout
 
 # Functionalities
 
-[All functionalities already implemented](Fonctionnalité)
+[All functionalities already implemented](Fonctionnalité-actuelle)
 
 # Technical
 
