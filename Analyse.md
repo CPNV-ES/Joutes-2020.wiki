@@ -96,7 +96,39 @@
 
 Le projet s'est globalement bien déroulé, la communication en équipe était claire et tous les membres étaient informés de l'avancement des tâches du projet.
 
-Les tâches étaient distribuées en fonction du travail fini précédemment. Par exemple quelqu'un travaillait sur les poules, il récupérait alors une autre tâche liée aux poules. L'équipe a décidé que chaque personne se spécialiserait dans un type de donnée (poule, tournois, user, etc.) pour être plus productif. Chaque personne partageait son travailles lors des daily meetings ou des reviews ce qui a permis à l'équipe d'avoir des connaissances dans d'autres domaines que le sien.
+Les tâches étaient distribuées en fonction du travail fini précédemment. Par exemple quelqu'un travaillait sur les poules, il récupérait alors une autre tâche liée aux poules. L'équipe a décidé que chaque personne se spécialiserait dans un type de donnée (poule, tournois, user, etc.) pour être plus productif. Chaque personne partageait son travaille lors des daily meetings ou des reviews ce qui a permis à l'équipe d'avoir des connaissances dans d'autres domaines que le sien.
 
 Ainsi, une personne en difficulté pouvait toujours demander de l'aide à ses collègues même s'ils sont moins calés sur le sujet.
 
+
+## Améliorations possibles
+
+- Définition d'une charte graphique
+    - Actuellement les couleurs des boutons/fonds ne sont pas claires il serait bien de créer une charte graphique pour que ces informations soient définies.
+
+- Inscription
+    - Pour le moment il est possible de se connecter sur le site, mais il n'est pas possible de s'inscrire à un tournoi.
+    - Il faudra ajouter cette fonctionnalité pour que projet soit utilisable pour les futures joutes.
+
+- Visionnage
+    - Il faudra faire une fenêtre permettant de voir l'ordre des matches pour une poule. Cette fenêtre serait affichée sur un écran de télévision.
+
+- Gestion des anciens élèves
+    - Si un élève termine le CPNV il est supprimé des étudiants il faudra que cet élève soit supprimé de la base de données du site en même temps.
+
+- Onglet "Tournois"
+    - Actuellement l'onglet "Tournois" affiche tous les tournois existants.
+    - Nous proposons de transformer cet onglet en "Mes tournois" il afficherait les tournois où l'utilisateur connecté voit tous les tournois où il participe.
+
+- Visionnage des équipes dans une poule
+    - Il faudra faire une maquette pour l'affichage des équipes par classement.
+    - Nous proposons:
+        - De fusionner la colonne "classement" à "équipe" pour garder une table large.
+        - De mettre le classement devant le nom de l'équipe.
+        - De ne pas afficher les classements avant que la poule soit "en cours".
+        - De mettre le mot "horaire" à la place de "commence à" dans l'en-tête du tableau.
+        - De mettre le format suivant pour le nom de la poule : "1 - A" ce qui correspond à "numéro de phase - nom de la poule".
+
+- État événement/poule
+    - Il faudra ajouter dans la méthode des poules et des évènements des fonctions permettant d'avoir un retour de l'état actuel.
+    - Ces fonctions permettraient d'ajouter des fonctionnalités en rapport à l'état de l'événement ou de la poule.
