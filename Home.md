@@ -13,17 +13,17 @@ Here we found the summary of all the documentation for the Joutes project.
 3. [Datatable]()
 
 ## Deployment
-* [Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
+[Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
 
 ## Dev login
 Link to [login procedure](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%A0-l'application)
 
-# Functionalities
+## Functionalities
 
-* [All functionalities already implemented](Fonctionnalité-actuelle)
+* [All functionalities already implemented](https://github.com/CPNV-ES/Joutes-2020/wiki/Fonctionnalit%C3%A9-actuelle)
 * [Functionalities added (2020-2021)](https://github.com/CPNV-ES/Joutes-2020/wiki/Analyse#fonctionalit%C3%A9s-ajout%C3%A9es)
 
-# Technical
+## Technical
 
 [Technical Documentation](https://github.com/CPNV-ES/Joutes-2020/wiki/Doc-technique)
 
