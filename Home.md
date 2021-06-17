@@ -16,7 +16,7 @@ Here we found the summary of all the documentation for the Joutes project.
 * [Manual deploy](https://github.com/CPNV-ES/Joutes-2020/wiki/Deployment)
 
 ## Dev login
-Voici le lien vers [la procédure de connection](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%A0-l'application)
+Link to [login procedure](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%A0-l'application)
 
 # Functionalities
 
