@@ -1,5 +1,3 @@
-![CPNV joutes logo](https://github.com/CPNV-ES/Joutes/blob/master/wiki/logo-black.png)
-
 # Joutes 2020 - Fonctionnalités
 
 Ce document contient la liste de toutes les fonctionnalités de l'application joutes actuelle.
