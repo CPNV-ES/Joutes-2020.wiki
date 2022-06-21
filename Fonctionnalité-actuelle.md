@@ -14,7 +14,7 @@ Cette liste sera utile lors du développement de la nouvelle application des jou
 **Administrateur :** Gère les ressources
 
 
-## Fonctionnalités actuelles
+## Fonctionnalités 2021
 
 ### Événements :
 
