@@ -29,3 +29,11 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Les matches sont regroupé par pool et sont listé seulement si ils n'ont pas de score inscrit et sont trié par ordre chronologique
 * L'heure, les équipes participante ainsi que le terrain sont affiché pour chaque matche.
 * Si l'heure d'un match est passé et que le match le précédant sur le même terrain n'a pas de score inscrit, il devient alors rouge pour indiqué le retard (le précédant). 
+
+## Bilan de la marche du projet
+Le projet c'est globalement bien déroulé de très grand apport technique ont été apporté ainsi que énormément de fonctionnalité techniques permettant à l'application d'être plus fonctionnel que jamais.
+La dettes technique du projet à été le plus gros facteur de ralentissement du projet car malgré un travail acharné pour rattrapé celle-ci elle ralentissait forcement la progression de par son omniprésence.
+Le fonctionnement et la répartition du travail grâce à iceScrum à permis au chacun de travaillé indépendamment et à répartir la charge de travail de manière égal.
+
+## Améliorations Possibles
+
