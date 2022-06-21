@@ -22,6 +22,7 @@ Link to [login procedure](https://github.com/CPNV-ES/Joutes-2020/wiki/Login-%C3%
 
 * [All functionalities already implemented](https://github.com/CPNV-ES/Joutes-2020/wiki/Fonctionnalit%C3%A9-actuelle)
 * [Functionalities added (2020-2021)](https://github.com/CPNV-ES/Joutes-2020/wiki/Analyse#fonctionalit%C3%A9s-ajout%C3%A9es)
+* Functionalities added (2021-2022)
 
 ## Technical
 
