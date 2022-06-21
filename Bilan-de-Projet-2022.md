@@ -4,7 +4,16 @@
 
 # Bilan du projet en juin 2022
 
+## Apport techniques
+
+### Seeder
+des modification on été faites dans les seeders pour permettre de seed la base de donné sans donnée de test en cas de déploiement en production. 
+* Séparation des seeders de données de test et des seeders natif
+* Création d'une architecture de dossier visant à séparé les natifs et ceux de test
+* Création d'un seeder global permettant d'appeler les seeders voulu selon l’environnement définit dans le .env
+
 ## Fonctionnalités ajoutées
+
 ### Événement
 #### Vérifié l’inscription de toutes
 * Lorsque un organisateur est connecté un bouton "Nombre d'inscription: xxx" est visible sur un événement en inscription.
