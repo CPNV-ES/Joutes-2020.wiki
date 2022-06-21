@@ -7,9 +7,16 @@
 ## Fonctionnalités ajoutées
 ### Événement
 #### Vérifié l’inscription de toutes
-* Lorsque un utilisateur est connecté un bouton "Nombre d'inscription: xxx" est visible sur un événement en inscription.
+* Lorsque un organisateur est connecté un bouton "Nombre d'inscription: xxx" est visible sur un événement en inscription.
 * Le bouton "Nombre d'inscription:xxx" indique un pourcentage d'inscription.
 * Lorsque le bouton est cliqué la page de status d’inscription est affiché.
 * La page status d’inscription affiche la liste de toutes les classes connu de l'application et liste les élèves de chaque classe(trié par nom de famille).
 * la liste affiche également le status d’inscription de chaque élève. 
- 
+#### Afficher les matches à venir
+* Lorsque un organisateur est connecté un bouton "Affichage Kiosque" est disponible dans la page de détail d'un événement en cours.
+* Lorsque le bouton est cliqué la page de carrousel des tournois est affiché
+* La page affiche un carrousel de tournois ayant au moins une poule dans l'état "Prête" ou "En cours"
+* Les pages du carrousel contiennent le nom l'état et les matches de chaque pool dans l'état "Prête" ou "En cours" du tournoi en question
+* Les matches sont regroupé par pool et sont listé seulement si ils n'ont pas de score inscrit et sont trié par ordre chronologique
+* L'heure, les équipes participante ainsi que le terrain sont affiché pour chaque matche.
+* Si l'heure d'un match est passé et que le match le précédant sur le même terrain n'a pas de score inscrit, il devient alors rouge pour indiqué le retard (le précédant). 
