@@ -71,4 +71,4 @@ Pour remédié à ce problème il faudrait faire cette appel une fois et gardé 
 
 ## A faire
 - la feature/poules est terminée, mais le composant de pool 'resources/views/components' dans la branche develop est refactorisé donc vous 
-  devez modifier le composant de pool dans la branche feature/poules avant de fermer la feature afin qu'il n'y ait pas de conflit de fusion.
+  devez modifier le composant de pool dans la branche feature/poules avant de fermer la feature afin qu'il n'y ait pas de conflit de merge.
