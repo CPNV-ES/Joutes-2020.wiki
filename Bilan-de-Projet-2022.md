@@ -29,6 +29,9 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Les matches sont regroupé par pool et sont listé seulement si ils n'ont pas de score inscrit et sont trié par ordre chronologique
 * L'heure, les équipes participante ainsi que le terrain sont affiché pour chaque matche.
 * Si l'heure d'un match est passé et que le match le précédant sur le même terrain n'a pas de score inscrit, il devient alors rouge pour indiqué le retard (le précédant). 
+#### Voir mon programme
+* Lorsqu'un participant est connecté, un bouton "Mon Programme" est disponible dans la page d’un événement auquel le participant est inscrit
+* Lorsque le bouton est cliqué, le participant est rediriger sur une page affichant les tournois auxquels il est inscrit (au travers d’une équipe). Pour chaque tournoi, sont affichés les heures de début et fin, ainsi que le nom de son équipe.
 
 ### Poules
 #### Générer des matches
