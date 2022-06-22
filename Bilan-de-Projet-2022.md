@@ -20,6 +20,7 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsque la proposition d’inscription est cliquée, l’application demande à l'utilisateur de choisir son rôle entre `participant` ou `Gestionnaire`. Une fois le choix effectué, l'utilisateur retombe sur la page d’accueil comme déjà inscrit.
 * Lorsqu’ aucun événement n’est dans l'état ‘inscriptions’ et que l'utilisateur n'est pas inscrit à un événement actuel, la page d’accueil indique qu’il n’y a aucun événement prévu
 * Lorsqu'un événement est dans l'état ‘inscriptions’ ou ‘en cours’ et que l'utilisateur y est déjà inscrit, la page d’accueil indique qu'il est déjà inscrit et sous quel rôle (participant ou gestionnaire)
+* La page d’accueil montre les événements ‘Terminés’ auxquels l'utilisateur a participé.
 #### Vérifié l’inscription de toutes
 * Lorsque un organisateur est connecté un bouton "Nombre d'inscription: xxx" est visible sur un événement en inscription.
 * Le bouton "Nombre d'inscription:xxx" indique un pourcentage d'inscription.
