@@ -96,9 +96,7 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsque l'administrateur change le rôle spécifique dans la colonne, "participations" , le nouveau rôle est enregistré et un message de confirmation est affiché.
 
 ## Bilan de la marche du projet
-Le projet c'est globalement bien déroulé de très grand apport technique ont été apporté ainsi que énormément de fonctionnalité techniques permettant à l'application d'être plus fonctionnel que jamais.
-La dettes technique du projet à été le plus gros facteur de ralentissement du projet car malgré un travail acharné pour rattrapé celle-ci elle ralentissait forcement la progression de par son omniprésence.
-Le fonctionnement et la répartition du travail grâce à iceScrum à permis au chacun de travaillé indépendamment et à répartir la charge de travail de manière égal.
+Le projet, c'est globalement bien déroulé de très grand apport technique ont été apporté ainsi qu'énormément de fonctionnalité technique permettant à l'application d'être plus fonctionnel que jamais. La dette technique du projet a été le plus gros facteur de ralentissement du projet, car malgré un travail acharné pour rattraper celle-ci, elle ralentissait forcément la progression de par son omniprésence. Le fonctionnement et la répartition du travail grâce à iceScrum à permis à chacun de travaillé indépendamment et à répartir la charge de travail de manière égale.
 
 ## Améliorations Possibles
 #### Appel à l'API
