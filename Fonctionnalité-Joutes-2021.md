@@ -1,6 +1,6 @@
 # Joutes 2020 - Fonctionnalités
 
-Ce document contient la liste de toutes les fonctionnalités de l'application joutes actuelle.
+Ce document contient la liste de toutes les fonctionnalités de l'application joutes 2021.
 Cette liste sera utile lors du développement de la nouvelle application des joutes : Joutes 2021.
 
 # 
