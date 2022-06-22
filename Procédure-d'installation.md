@@ -2,8 +2,8 @@
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. If during the installation, you come up with any problems, we have a section at the end of the readme that may help you.
 
 - Git 2.25
-- PHP 7.4.1
-- Laravel 6.2
+- PHP 8
+- Laravel 8
 - MariaDB 10.4
 - Composer 1.9.3
 - Node 12.15.0
@@ -23,7 +23,7 @@ $ php -r "unlink('composer-setup.php');"
 
 # Installation
 
-**As an alternative, you can set up the project with Docker. See instructions below.**
+**As an alternative, you can set up the project with Docker. See instructions in readme.**
 
 First of all, clone the GitHub repository
 
