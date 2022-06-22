@@ -51,7 +51,6 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsque le bouton est cliqué, le participant reçoit un message de confirmation instantané et la page indique que l'équipe est en attente de validation.
 
 #### Valider les équipes
-
 * lorsqu'une équipe a été validée par un organisateur, elle contient une checkmark dans la colonne Valid.
 * lorsqu'une équipe est complète, le capitaine de l'équipe annonce que l'équipe est complète en cliquant sur une checkmark dans la colonne complète.
 * lorsqu'une équipe a été annoncée complète par son capitaine, elle contient une coche dans la colonne 'Complète'. 
@@ -59,6 +58,12 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsque l'organisateur clique sur le bouton 'Valider', l'équipe est validée et un message confirme le succès de l'opération.
 * Lorsque l'organisateur clique sur le bouton 'Refuser', un message confirme le succès de l'opération, l'équipe n'est pas validée et son statut 'Complet' est annulé.
 
+#### Team creation
+* Lorsqu'un participant crée une équipe, il devient automatiquement le capitaine.
+* Lorsqu'un participant est connecté, un lien est disponible dans sur la page d’un tournoi pour accéder à la "page de l'équipe" .
+* Lorsque le bouton est cliqué, le participant est rediriger sur une page d’information des membres de l'équipe.
+* Lorsqu'un participant est capitaine, un bouton 'check' est disponible sur le côté de chaque membre pour choisir le prochain capitain.
+* Lorsque le capitain choisit le prochain capitaine, il devient un simple membre et reçoit un message de confirmation instantané et la page montre que le capitaine de l'équipe a changé.
 
 ### Poules
 #### Générer des matches
