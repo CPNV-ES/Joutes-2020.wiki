@@ -49,6 +49,15 @@ des modification on été faites dans les seeders pour permettre de seed la base
 
 * Lorsque la création de l'équipe est soumise au formulaire avec un nom qui n'a pas passé la critique requise, le participant revient à la page du tournoi et un message (flash) indique le rejet.
 
+#### Finaliser mon équipe
+* Lorsqu'un participant est capitain, un bouton "Complète" est disponible sur la page de détail d'une équipe en formation.
+
+* Lorsque le bouton est cliqué, le participant reçoit un message de confirmation instantané et la page indique que l'équipe est en attente de validation.
+
+#### Valider les équipes
+
+
+
 
 ### Poules
 #### Générer des matches
