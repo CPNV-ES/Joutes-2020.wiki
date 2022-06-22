@@ -95,9 +95,6 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Dans la page des personnes (route ‘/users’), avec un événement qui est dans l'état ‘Inscriptions’ ou ‘En cours’ listé dans la colonne ‘participations’, le rôle spécifique de cet utilisateur durant cet événement est dans une dropdown list
 * Lorsque l'administrateur change le rôle spécifique dans la colonne, "participations" , le nouveau rôle est enregistré et un message de confirmation est affiché.
 
-L'événement
-Le rôle spécifique de cet utilisateur durant cet événement
-
 ## Bilan de la marche du projet
 Le projet c'est globalement bien déroulé de très grand apport technique ont été apporté ainsi que énormément de fonctionnalité techniques permettant à l'application d'être plus fonctionnel que jamais.
 La dettes technique du projet à été le plus gros facteur de ralentissement du projet car malgré un travail acharné pour rattrapé celle-ci elle ralentissait forcement la progression de par son omniprésence.
