@@ -39,3 +39,7 @@ Le fonctionnement et la répartition du travail grâce à iceScrum à permis au 
 #### Appel à l'API
 Pour le bien de la vérification de l’inscription de toutes des appels à l'API de l'intranet on été mis en place. l'implémentation actuel fais que pour chaque événement affiché l'appel de récupération des étudiants est effectué ce qui pourrait avoir comme effet de ralentir l'application.
 Pour remédié à ce problème il faudrait faire cette appel une fois et gardé le résultat stocké d'une quelconque manière en local et le mettre à jour uniquement en cas de modification des classes dans l'application.
+
+## A faire
+- la feature/poules est terminée, mais le composant de pool 'resources/views/components' dans la branche develop est refactorisé donc vous 
+  devez modifier le composant de pool dans la branche feature/poules avant de fermer la feature afin qu'il n'y ait pas de conflit de fusion.
