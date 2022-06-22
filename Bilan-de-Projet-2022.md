@@ -73,6 +73,13 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsque la poule est créée avec le mode "Aller-retour", la génération des matches fait affronter chaque équipe fictive deux fois, et cela, de la manière la plus équitable possible. (ex. pas d'équipe qui joue 3 fois d'affilée ...)
 * Lorsque 6 équipes sur 8 sont connues nommément, mais que personne n'est inscrit pour l'instant en tant qu'équipe 7 et 8, la génération des matches en phase 1 utilise les noms concrets et fictifs.
 * Lorsque les équipes des poules de phase N>1 sont toujours inconnues au moment de planifier les matches, la génération des matches utilisent les noms fictifs construits sur le modèle _rang_ de _poule_. 
+#### Assigner les participants
+* Lorsque le nombre d'équipes inscrites à un tournoi atteint le nombre maximum d'équipes du tournoi, le bouton pour ajouter une équipe n'est plus proposé.
+*  lorsque l'inscription au tournoi est terminée, l'organisateur peut assigner ces équipes à des pools différents. 
+   - en sélectionnant chaque équipe et en sélectionnant une poule
+   - assigner ces équipes au hasard
+* Lorsque la poule est terminée, un bouton "Terminer le pool" est avaiIable sur la page.
+* Lorsque le bouton est cliqué, la liste des équipes de la phase supérieure de la poule affiche les noms réels des équipes au lieu de l'original "<pool> de <rank>".
 
 ### Administratif 
 #### Gérer les rôles
