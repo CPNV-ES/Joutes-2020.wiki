@@ -42,6 +42,22 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsque 6 équipes sur 8 sont connues nommément, mais que personne n'est inscrit pour l'instant en tant qu'équipe 7 et 8, la génération des matches en phase 1 utilise les noms concrets et fictifs.
 * Lorsque les équipes des poules de phase N>1 sont toujours inconnues au moment de planifier les matches, la génération des matches utilisent les noms fictifs construits sur le modèle _rang_ de _poule_. 
 
+### Administratif 
+#### Gérer les rôles
+* Redéfinition des rôles au sein du projet :
+`ADMIN => Administrateur`
+`GEST => Gestionnaire`
+`PART => Participant`
+`ORG => Organisateur`
+* La page de rôles (/roles) supprimés du projet car devenu inutile
+* Lorsqu'un administrateur est connecté sur la page des personnes (/users), une colonne rôle permet de modifier le rôle global d'un utilisateur.
+* Pour un utilisateur qui a participé à plusieurs événements, la colonne ‘Participations’ montre les participations l’une sous l’autre avec: `L'événement`
+`Le rôle spécifique de cet utilisateur durant cet événement`
+* Dans la page des personnes (route ‘/users’), avec un événement qui est dans l'état ‘Inscriptions’ ou ‘En cours’ listé dans la colonne ‘participations’, le rôle spécifique de cet utilisateur durant cet événement est dans une dropdown list
+* Lorsque l'administrateur change le rôle spécifique dans la colonne, "participations" , le nouveau rôle est enregistré et un message de confirmation est affiché.
+
+L'événement
+Le rôle spécifique de cet utilisateur durant cet événement
 
 ## Bilan de la marche du projet
 Le projet c'est globalement bien déroulé de très grand apport technique ont été apporté ainsi que énormément de fonctionnalité techniques permettant à l'application d'être plus fonctionnel que jamais.
