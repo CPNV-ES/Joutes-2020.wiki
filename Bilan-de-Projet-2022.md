@@ -32,9 +32,13 @@ des modification on été faites dans les seeders pour permettre de seed la base
 
 ### Poules
 #### Générer des matches
- _En tant qu'organisateur, Je veux que l'application génère automatiquement des matches Pour qu'il ne me reste plus qu'à peaufiner les détails_
- * Connecté en tant qu'organisateur Quand je vais sur la page d'un tournois qui appartient à un évènement "en préparation"  ou "en enregistrement". il y a un bouton "générer les matches" présent sous chaque poule 'en préparation' qui n'a aucun match planifié
-* Quand je clique sur le bouton "générer les matches". Je suis redirigé vers la page de détails de la poule, qui affichera les différents matches générés
+ * Lorsqu'un organisateur est connecté sur la page d'un tournoi qui appartient à un événement "en préparation" ou "en enregistrement". Un bouton "générer les matches" est présent sous chaque poule 'en préparation' qui n'a aucun match planifié
+* L'action du bouton "générer les matches" redirige vers la page de détails de la poule, qui affiche les différents matches générés
+* Lorsque la poule est créée avec le mode "Matches simple", la génération des matches fait affronter chaque équipe fictive une fois, et cela, de la manière la plus équitable possible. (ex. pas d'équipe qui joue 3 fois d'affilée
+* Lorsque la poule est créée avec le mode "Aller-retour", la génération des matches fait affronter chaque équipe fictive deux fois, et cela, de la manière la plus équitable possible. (ex. pas d'équipe qui joue 3 fois d'affilée ...)
+* Lorsque 6 équipes sur 8 sont connues nommément, mais que personne n'est inscrit pour l'instant en tant qu'équipe 7 et 8, la génération des matches en phase 1 utilise les noms concrets et fictifs.
+* Lorsque les équipes des poules de phase N>1 sont toujours inconnues au moment de planifier les matches, la génération des matches utilisent les noms fictifs construits sur le modèle _rang_ de _poule_. 
+
 
 ## Bilan de la marche du projet
 Le projet c'est globalement bien déroulé de très grand apport technique ont été apporté ainsi que énormément de fonctionnalité techniques permettant à l'application d'être plus fonctionnel que jamais.
