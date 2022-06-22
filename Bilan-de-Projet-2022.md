@@ -39,6 +39,17 @@ des modification on été faites dans les seeders pour permettre de seed la base
 * Lorsqu'un participant est connecté, un bouton "Mon Programme" est disponible dans la page d’un événement auquel le participant est inscrit
 * Lorsque le bouton est cliqué, le participant est rediriger sur une page affichant les tournois auxquels il est inscrit (au travers d’une équipe). Pour chaque tournoi, sont affichés les heures de début et fin, ainsi que le nom de son équipe.
 
+### Equipe
+#### Créer une équipe
+*Lorsqu'un participant est connecté, un bouton "Créer une équipe" est disponible sur la page d'un tournoi faisant partie d'un événement en préparation.
+
+*Lorsque le bouton est cliqué, le participant est redirigé vers une page pour saisir un nom d'équipe . le nom de l'équipe doit comporter plus de 4 caractères et n'existe pas encore dans l'application.
+
+*Lorsque la nouvelle équipe est soumise, le participant revient à la page du tournoi, visible et un message (flash) confirme la création.
+
+*Lorsque la création de l'équipe est soumise au formulaire avec un nom qui n'a pas passé la critique requise, le participant revient à la page du tournoi et un message (flash) indique le rejet.
+
+
 ### Poules
 #### Générer des matches
  * Lorsqu'un organisateur est connecté sur la page d'un tournoi qui appartient à un événement "en préparation" ou "en enregistrement". Un bouton "générer les matches" est présent sous chaque poule 'en préparation' qui n'a aucun match planifié
