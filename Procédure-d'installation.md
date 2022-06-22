@@ -2,7 +2,7 @@
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. If during the installation, you come up with any problems, we have a section at the end of the readme that may help you.
 
 - Git 2.25
-- PHP 8
+- PHP 8.1
 - Laravel 8
 - MariaDB 10.4
 - Composer 1.9.3
