@@ -106,6 +106,12 @@ Pour remédié à ce problème il faudrait faire cette appel une fois et gardé 
 #### Migrer sur la version 9 de laravel
 Migrer sur la dernière version de laravel afin de bénéficier des derniers avantages.
 
+#### Refactorisation
+* Optimiser le temps de chargement du login et de la page d'accueil
+* Supprimer les query builders
+* Faire respecter les formes normales en base de données
+* Mise à jours de Bootstrap
+
 ## A faire
 - la feature/poules est terminée, mais le composant de pool 'resources/views/components' dans la branche develop est refactorisé donc vous 
   devez modifier le composant de pool dans la branche feature/poules avant de fermer la feature afin qu'il n'y ait pas de conflit de merge.
