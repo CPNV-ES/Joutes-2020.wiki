@@ -106,7 +106,7 @@ Pour remédié à ce problème il faudrait faire cette appel une fois et gardé 
 #### Migrer sur la version 9 de laravel
 Migrer sur la dernière version de laravel afin de bénéficier des derniers avantages.
 
-#### Refactorisation
+#### Amélioration générale
 * Optimiser le temps de chargement du login et de la page d'accueil
 * Supprimer les query builders
 * Faire respecter les formes normales en base de données
