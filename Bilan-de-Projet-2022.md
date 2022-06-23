@@ -67,6 +67,7 @@ des modification on été faites dans les seeders pour permettre de seed la base
 
 ### Poules
 #### Générer des matches
+* Les matches sont générés avec l'algorithme "round robin" : https://nrich.maths.org/1443
  * Lorsqu'un organisateur est connecté sur la page d'un tournoi qui appartient à un événement "en préparation" ou "en enregistrement". Un bouton "générer les matches" est présent sous chaque poule 'en préparation' qui n'a aucun match planifié
 * L'action du bouton "générer les matches" redirige vers la page de détails de la poule, qui affiche les différents matches générés
 * Lorsque la poule est créée avec le mode "Matches simple", la génération des matches fait affronter chaque équipe fictive une fois, et cela, de la manière la plus équitable possible. (ex. pas d'équipe qui joue 3 fois d'affilée
